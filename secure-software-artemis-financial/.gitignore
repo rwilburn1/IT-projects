@@ -1,0 +1,11 @@
+target/
+*.class
+.classpath
+.project
+.settings/
+.DS_Store
+
+# Keys and certificates stay out of the repo
+*.p12
+*.jks
+*.cer

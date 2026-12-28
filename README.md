@@ -11,11 +11,13 @@ Selected projects from my IT and cybersecurity coursework at Southern New Hampsh
 ## Cybersecurity
 | Project | Highlights |
 |---|---|
+| [Secure Software: Artemis Financial](secure-software-artemis-financial) | Security review of a Java REST API: 10 manual findings, 150 unique CVEs found with OWASP Dependency-Check, a mitigation plan, and a SHA-256 checksum service over HTTPS |
 | [Cybersecurity Foundations](cybersecurity-foundations) | Incident analysis, insider-threat response, security awareness training, NIST controls, and a role-based access control matrix |
 
 ## Software Development
 | Project | Highlights |
 |---|---|
+| [Mobile App Services: JUnit 5 Testing](mobile-app-services-junit-testing) | Contact, task and appointment services in Java with 109 requirements-based unit tests |
 | [SNHU Travel — Scrum-Agile Booking App](snhu-travel-agile-scrum) | Served as Scrum Master; Java Swing prototypes plus team charter, user stories, test cases, and sprint retrospective |
 | [Grazioso Rescue Animal System](grazioso-rescue-animal-system) | Object-oriented Java console app with inheritance, collections, and input validation |
 | [Operation Zero Trust](operation-zero-trust-text-game) | Cybersecurity-themed text adventure game in Python |
@@ -32,5 +34,5 @@ Selected projects from my IT and cybersecurity coursework at Southern New Hampsh
 
 ## Skills
 **Networking:** TCP/IP, subnetting, VLANs, DHCP, DNS, routing (static, RIP), NAT, VPN, Cisco Packet Tracer
-**Security:** CIA triad, NIST CSF/controls, access control, incident response, security awareness
-**Development:** Java, Python, MATLAB, Agile/Scrum, UML, requirements analysis, testing
+**Security:** CIA triad, NIST CSF/controls, access control, incident response, security awareness, secure code review, OWASP Dependency-Check, TLS/HTTPS
+**Development:** Java, Python, MATLAB, Agile/Scrum, UML, requirements analysis, JUnit 5, Maven, Spring Boot
